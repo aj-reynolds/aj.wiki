@@ -1,4 +1,4 @@
-Welcome to the aj wiki!
+[the link](pizza)Welcome to the aj wiki!
 
 Fail
 First
