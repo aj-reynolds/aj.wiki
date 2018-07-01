@@ -4,4 +4,6 @@
 * only thing that can go on canvas's are balls and imagesprite's
 * for time interval 1,000 = 1 second
 * procedural abstraction - give a name to a collection of blocks, hiding the details
-* 
+*  What does "Fill parent" mean in terms of setting the Width of the Canvas?
+
+"Fill parent" means that Canvas will span the entire width of its parent (the Screen).
