@@ -4,6 +4,6 @@
 * only thing that can go on canvas's are balls and imagesprite's
 * for time interval 1,000 = 1 second
 * procedural abstraction - give a name to a collection of blocks, hiding the details
-*  What does "Fill parent" mean in terms of setting the Width of the Canvas?
-
-"Fill parent" means that Canvas will span the entire width of its parent (the Screen).
+*  What does "Fill parent" mean in terms of setting the Width of the Canvas? "Fill parent" means that Canvas will span the entire width of its parent (the Screen).
+* The 3 events that MoleMash responds to is 1) a canvas 2) ImageSprite (icon) 3) Clock/timer
+* 
